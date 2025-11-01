@@ -1,0 +1,125 @@
+<resources>
+    <!-- existentes -->
+    <string name="app_name">UDBStudentApp</string>
+    <string name="app_brand">Don Bosco</string>
+    <string name="app_tagline">Tu compañero académico digital</string>
+    <string name="login_title">Iniciar Sesión</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="btn_login">Iniciar Sesión</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="text_or">o</string>
+    <string name="go_register">Registrarse</string>
+
+    <!-- registro -->
+    <string name="register_title">Crear cuenta</string>
+    <string name="hint_nombre">Nombre completo</string>
+    <string name="hint_universidad">Universidad</string>
+    <string name="hint_carrera">Carrera</string>
+    <string name="hint_semestre">Semestre </string>
+    <string name="btn_register">Crear cuenta</string>
+    <string name="go_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <string name="tab_inicio">Inicio</string>
+    <string name="tab_horarios">Horarios</string>
+    <string name="tab_actividades">Actividades</string>
+    <string name="tab_apuntes">Apuntes</string>
+    <string name="tab_perfil">Perfil</string>
+
+    <string name="add_class">Agregar clase</string>
+    <string name="hint_nombre_materia">Nombre de la materia</string>
+    <string name="hint_profesor">Profesor</string>
+    <string name="hint_aula">Aula</string>
+    <string name="label_dia">Día</string>
+    <string name="hint_hora_inicio">Hora de inicio</string>
+    <string name="hint_hora_fin">Hora de fin</string>
+    <string name="label_color">Color</string>
+
+    <string-array name="dias_semana">
+        <item>Lunes</item>
+        <item>Martes</item>
+        <item>Miércoles</item>
+        <item>Jueves</item>
+        <item>Viernes</item>
+        <item>Sábado</item>
+        <item>Domingo</item>
+    </string-array>
+
+    <string name="add_activity">Agregar actividad</string>
+    <string name="add_subject">Agregar materia</string>
+
+    <string name="label_materia">Materia</string>
+    <string name="hint_titulo_actividad">Título de la actividad</string>
+    <string name="hint_fecha">Fecha</string>
+    <string name="hint_hora">Hora</string>
+    <string name="hint_porcentaje">Porcentaje (0-100)</string>
+    <string name="label_completada">Completada</string>
+    <string name="label_calificada">Calificada</string>
+    <string name="hint_nota_0_10">Nota (0 - 10)</string>
+
+    <string name="add">Agregar</string>
+    <!-- Apuntes -->
+    <string name="add_note">Agregar apunte</string>
+    <string name="hint_titulo_apunte">Título</string>
+    <string name="select_file">Seleccionar archivo</string>
+    <string name="hint_url">https://…</string>
+    <string name="hint_descripcion">Descripción (opcional)</string>
+    <string name="hint_etiquetas">Etiquetas separadas por coma</string>
+
+    <!-- HOME / INICIO -->
+    <string name="home_greeting_default">Hola</string>
+    <string name="home_buenos_dias">Buenos días</string>
+    <string name="home_buenas_tardes">Buenas tardes</string>
+    <string name="home_buenas_noches">Buenas noches</string>
+
+    <string name="home_sub_greeting">Tu jornada de estudio empieza hoy 📚</string>
+
+    <!-- Próxima clase -->
+    <string name="home_next_class_title">Próxima clase</string>
+    <string name="home_next_class_empty">Sin clases registradas</string>
+    <string name="home_next_class_dash">—</string>
+
+    <!-- Estadísticas -->
+    <string name="home_stat_activities">actividades pendientes</string>
+    <string name="home_stat_notes">apuntes</string>
+
+    <!-- Tareas pendientes -->
+    <string name="home_pending_tasks_title">Tareas pendientes</string>
+    <string name="home_pending_empty">No tienes tareas pendientes 🎉</string>
+
+    <!-- Últimos apuntes -->
+    <string name="home_last_notes_title">Últimos apuntes</string>
+    <string name="home_notes_empty">Sin apuntes aún. Toca + para agregar.</string>
+
+    <!-- Encabezados y rótulos usados en el layout -->
+    <string name="home_greeting_default_full">Buenas,</string>
+    <string name="home_greeting_default_alt">Hola,</string>
+    <!-- Placeholders para Home -->
+    <string name="home_task_untitled">Tarea sin título</string>
+    <string name="home_note_untitled">Apunte sin título</string>
+    <!-- ===== Perfil ===== -->
+    <string name="profile_name_placeholder">Tu nombre</string>
+    <string name="profile_email_placeholder">tu@correo.com</string>
+    <string name="profile_edit">Editar perfil</string>
+    <string name="profile_dark_mode">Modo oscuro</string>
+    <string name="profile_change_password">Cambiar contraseña</string>
+    <string name="profile_sign_out">Cerrar sesión</string>
+
+    <!-- ===== Diálogo genérico ===== -->
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+    <!-- Etiquetas para el diálogo de perfil -->
+    <string name="profile_title_edit">Editar perfil</string>
+    <string name="profile_name">Nombre</string>
+    <string name="profile_email">Correo</string>
+
+    <!-- Perfil: mensajes -->
+    <string name="profile_no_email">Tu cuenta no tiene correo disponible</string>
+    <string name="profile_reset_sent">Te enviamos un correo para restablecer tu contraseña</string>
+    <string name="profile_signed_out">Sesión cerrada</string>
+    <string name="profile_name_empty">Escribe un nombre</string>
+    <string name="profile_name_updated">Nombre actualizado</string>
+
+
+
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/tab_inicio"
+        android:icon="@drawable/ic_home_24" />
+
+    <item
+        android:id="@+id/horariosFragment"
+        android:title="@string/tab_horarios"
+        android:icon="@drawable/ic_calendar_24" />
+
+    <item
+        android:id="@+id/actividadesFragment"
+        android:title="@string/tab_actividades"
+        android:icon="@drawable/ic_checklist_24" />
+
+    <item
+        android:id="@+id/apuntesFragment"
+        android:title="@string/tab_apuntes"
+        android:icon="@drawable/ic_note_24" />
+
+    <item
+        android:id="@+id/perfilFragment"
+        android:title="@string/tab_perfil"
+        android:icon="@drawable/ic_person_24" />
+</menu>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16455885059",
+    "project_id": "udbstudentapp",
+    "storage_bucket": "udbstudentapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16455885059:android:8839fc8f7c704724e00936",
+        "android_client_info": {
+          "package_name": "com.example.udbstudentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAans4yV8RpC8Nn1u3-sHkcto0t4L9iJCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

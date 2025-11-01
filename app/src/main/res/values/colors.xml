@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryBlue">#336CFB</color>
+    <color name="textPrimary">#222222</color>
+    <color name="textSecondary">#808B96</color>
+
+    <color name="color_azul">#E8F0FE</color>
+    <color name="color_verde">#E6F4EA</color>
+    <color name="color_amarillo">#FEF7E0</color>
+    <color name="color_morado">#F3E8FD</color>
+
+
+    <color name="chip_bg">#E8F0FE</color>
+
+</resources>
+
